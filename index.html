@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Афиша мероприятий</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="index.html" class="brand">
+        <span class="brand-square"></span>
+        <span class="brand-name">Афиша</span>
+      </a>
+
+      <nav class="main-menu">
+        <a href="index.html" class="menu-link active">Афиша</a>
+        <a href="about.html" class="menu-link">О проекте</a>
+      </nav>
+
+      <a href="favorites.html" class="saved-link">
+        <span class="saved-icon">♥</span>
+        <span>Избранное</span>
+        <span class="saved-badge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner-section">
+      <div class="container">
+        <div class="banner-box">
+          <span class="banner-label">Событие недели</span>
+          <h1 class="banner-heading">Вечер осетинской песни</h1>
+          <p class="banner-text">
+            12 декабря, 19:00 · Филармония. Хор и оркестр исполняют народные и авторские произведения.
+          </p>
+          <a href="#afisha-list" class="orange-btn">Смотреть афишу</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-section search-overlap" id="afisha-list">
+      <div class="container">
+        <div class="search-panel">
+          <input type="text" class="search-input" placeholder="Поиск по названию">
+          <div class="category-tabs">
+            <button type="button" class="tab-btn active">Все</button>
+            <button type="button" class="tab-btn">Концерты</button>
+            <button type="button" class="tab-btn">Театр</button>
+            <button type="button" class="tab-btn">Кино</button>
+            <button type="button" class="tab-btn">Стендап</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="container">
+        <h2 class="catalog-heading">Ближайшие события</h2>
+
+        <div class="cards-list">
+          <article class="event-card">
+            <div class="card-top">
+              <img src="images/event-1.jpg" alt="Вечер осетинской песни" class="card-photo">
+              <span class="card-category">Концерты</span>
+              <button type="button" class="like-btn">♡</button>
+            </div>
+            <div class="card-info">
+              <span class="card-time">12 дек, 19:00</span>
+              <h3 class="card-name">Вечер осетинской песни</h3>
+              <p class="card-location">Филармония</p>
+              <div class="card-bottom">
+                <span class="card-cost">500 ₽</span>
+                <a href="event.html" class="more-btn">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="card-top">
+              <img src="images/event-2.jpg" alt="Ревизор" class="card-photo">
+              <span class="card-category">Театр</span>
+              <button type="button" class="like-btn">♡</button>
+            </div>
+            <div class="card-info">
+              <span class="card-time">14 дек, 18:30</span>
+              <h3 class="card-name">Ревизор</h3>
+              <p class="card-location">Осетинский театр</p>
+              <div class="card-bottom">
+                <span class="card-cost">700 ₽</span>
+                <a href="event.html" class="more-btn">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="card-top">
+              <img src="images/event-3.jpg" alt="Стажёр" class="card-photo">
+              <span class="card-category">Кино</span>
+              <button type="button" class="like-btn">♡</button>
+            </div>
+            <div class="card-info">
+              <span class="card-time">25 дек, 19:00</span>
+              <h3 class="card-name">Стажёр</h3>
+              <p class="card-location">Столичный</p>
+              <div class="card-bottom">
+                <span class="card-cost">900 ₽</span>
+                <a href="event.html" class="more-btn">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="card-top">
+              <img src="images/event-4.jpg" alt="Хетаг Хугаев" class="card-photo">
+              <span class="card-category">Стендап</span>
+              <button type="button" class="like-btn">♡</button>
+            </div>
+            <div class="card-info">
+              <span class="card-time">12 дек, 19:00</span>
+              <h3 class="card-name">Хетаг Хугаев</h3>
+              <p class="card-location">КЗ СОГУ</p>
+              <div class="card-bottom">
+                <span class="card-cost">500 ₽</span>
+                <a href="event.html" class="more-btn">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="card-top">
+              <img src="images/event-5.jpg" alt="Сослан Дзуцев" class="card-photo">
+              <span class="card-category">Концерты</span>
+              <button type="button" class="like-btn">♡</button>
+            </div>
+            <div class="card-info">
+              <span class="card-time">22 дек, 19:00</span>
+              <h3 class="card-name">Сослан Дзуцев</h3>
+              <p class="card-location">КЗ СОГУ</p>
+              <div class="card-bottom">
+                <span class="card-cost">1500 ₽</span>
+                <a href="event.html" class="more-btn">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="card-top">
+              <img src="images/event-6.jpg" alt="Моя тёща" class="card-photo">
+              <span class="card-category">Театр</span>
+              <button type="button" class="like-btn">♡</button>
+            </div>
+            <div class="card-info">
+              <span class="card-time">30 дек, 17:00</span>
+              <h3 class="card-name">Моя тёща</h3>
+              <p class="card-location">Осетинский театр</p>
+              <div class="card-bottom">
+                <span class="card-cost">500 ₽</span>
+                <a href="event.html" class="more-btn">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="card-top">
+              <img src="images/event-7.jpg" alt="1 + 1" class="card-photo">
+              <span class="card-category">Кино</span>
+              <button type="button" class="like-btn">♡</button>
+            </div>
+            <div class="card-info">
+              <span class="card-time">12 дек, 19:00</span>
+              <h3 class="card-name">1 + 1</h3>
+              <p class="card-location">Алания Синема</p>
+              <div class="card-bottom">
+                <span class="card-cost">600 ₽</span>
+                <a href="event.html" class="more-btn">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="card-top">
+              <img src="images/event-8.jpg" alt="Предложение" class="card-photo">
+              <span class="card-category">Кино</span>
+              <button type="button" class="like-btn">♡</button>
+            </div>
+            <div class="card-info">
+              <span class="card-time">12 дек, 19:00</span>
+              <h3 class="card-name">Предложение</h3>
+              <p class="card-location">Столичный</p>
+              <div class="card-bottom">
+                <span class="card-cost">750 ₽</span>
+                <a href="event.html" class="more-btn">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand-square"></span>
+            <span class="brand-name">Афиша</span>
+          </a>
+          <p class="footer-desc">Лучшие события города в одном месте.</p>
+        </div>
+
+        <nav class="footer-menu">
+          <a href="index.html" class="footer-link">Афиша</a>
+          <a href="about.html" class="footer-link">О проекте</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Афиша Владикавказа.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

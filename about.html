@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О проекте</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="brand">
+                <span class="brand-square"></span>
+                <span class="brand-name">Афиша</span>
+            </a>
+
+            <nav class="main-menu">
+                <a href="index.html" class="menu-link">Афиша</a>
+                <a href="about.html" class="menu-link active">О проекте</a>
+            </nav>
+
+            <a href="favorites.html" class="saved-link">
+                <span class="saved-icon">♥</span>
+                <span>Избранное</span>
+                <span class="saved-badge">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-hero">
+            <div class="container">
+                <h1 class="about-heading">Помогаем находить лучшие события города</h1>
+                <p class="about-lead">
+                    Мы собираем концерты, спектакли, кино и выставки в одну афишу, чтобы вы тратили минуту на выбор, а
+                    не вечер.
+                </p>
+
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <span class="stat-num">120+</span>
+                        <span class="stat-label">событий в месяц</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">18</span>
+                        <span class="stat-label">площадок</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num">5 000</span>
+                        <span class="stat-label">читателей</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="add-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="form-card">
+                        <h2 class="form-heading">Добавьте своё мероприятие</h2>
+                        <p class="form-sub">Заполните данные, мы проверим их и опубликуем событие в афише.</p>
+
+                        <form class="add-form">
+                            <div class="field-group">
+                                <label class="field-label" for="event-title">Название мероприятия</label>
+                                <input type="text" id="event-title" class="text-field"
+                                    placeholder="Концерт Сослана Дзуцева">
+                            </div>
+
+                            <div class="field-group">
+                                <span class="field-label">Тип мероприятия</span>
+                                <div class="type-buttons">
+                                    <button type="button" class="tab-btn active">Концерт</button>
+                                    <button type="button" class="tab-btn">Театр</button>
+                                    <button type="button" class="tab-btn">Кино</button>
+                                    <button type="button" class="tab-btn">Стендап</button>
+                                </div>
+                            </div>
+
+                            <div class="field-group">
+                                <label class="field-label" for="event-desc">Описание мероприятия</label>
+                                <textarea id="event-desc" class="area-field" rows="4" maxlength="500"
+                                    placeholder="Расскажите, что будет на мероприятии, кто выступает и кому оно подойдёт"></textarea>
+                                <span class="char-counter">0 / 500</span>
+                            </div>
+
+                            <div class="field-group">
+                                <span class="field-label">Фото мероприятия</span>
+                                <label class="upload-area" for="event-photo">
+                                    <input type="file" id="event-photo" class="file-hidden"
+                                        accept="image/jpeg,image/png,image/webp">
+                                    <span class="upload-title">Перетащите фото сюда или нажмите, чтобы выбрать</span>
+                                    <span class="upload-hint">JPG, PNG или WebP, до 5 МБ</span>
+                                </label>
+                            </div>
+
+                            <div class="two-cols">
+                                <div class="field-group">
+                                    <label class="field-label" for="event-date">Дата</label>
+                                    <input type="date" id="event-date" class="text-field">
+                                </div>
+                                <div class="field-group">
+                                    <label class="field-label" for="event-time">Время начала</label>
+                                    <input type="time" id="event-time" class="text-field">
+                                </div>
+                            </div>
+
+                            <div class="field-group">
+                                <label class="field-label" for="event-place">Место проведения</label>
+                                <input type="text" id="event-place" class="text-field" placeholder="КЗ СОГУ">
+                            </div>
+
+                            <div class="field-group">
+                                <label class="field-label" for="event-price">Стоимость, ₽</label>
+                                <div class="price-row">
+                                    <input type="number" id="event-price" class="text-field price-input"
+                                        placeholder="500">
+                                    <label class="check-label">
+                                        <input type="checkbox" class="check-box">
+                                        <span>Вход бесплатный</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="orange-btn submit-btn">Добавить</button>
+                        </form>
+                    </div>
+
+                    <aside class="about-side">
+                        <div class="preview-block">
+                            <h3 class="side-heading">Так увидят ваше событие</h3>
+                            <p class="side-sub">Карточка обновляется, пока вы заполняете форму.</p>
+
+                            <article class="event-card preview-card">
+                                <div class="card-top preview-cover">
+                                    <span class="card-category">Концерт</span>
+                                </div>
+                                <div class="card-info">
+                                    <span class="card-time">Дата и время</span>
+                                    <h4 class="card-name">Название мероприятия</h4>
+                                    <p class="card-location">Место проведения</p>
+                                    <div class="preview-price">Стоимость</div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="contacts-block">
+                            <h3 class="side-heading">Контакты</h3>
+                            <p class="contacts-text">Владикавказ, ул. Ватутина, 44-46<br>СОГУ, ФМКН</p>
+                            <div class="map-frame-box">
+                                <iframe src="https://yandex.ru/map-widget/v1/?ll=44.691033%2C43.025749&z=17.91" class="map-frame" allowfullscreen loading="lazy">
+                                </iframe>
+                            </div>
+                        </div>
+
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="faq-heading">Частые вопросы</h2>
+
+                <div class="faq-list">
+                    <details class="faq-item" open>
+                        <summary class="faq-question">
+                            <span>Как добавить событие?</span>
+                            <span class="faq-sign"></span>
+                        </summary>
+                        <p class="faq-answer">
+                            Заполните форму выше.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>Сколько стоит размещение?</span>
+                            <span class="faq-sign"></span>
+                        </summary>
+                        <p class="faq-answer">
+                            Базовое размещение мероприятий в городской афише бесплатное.
+                        </p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>Как быстро появится событие?</span>
+                            <span class="faq-sign"></span>
+                        </summary>
+                        <p class="faq-answer">
+                            Событие появляется сразу.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="brand">
+                        <span class="brand-square"></span>
+                        <span class="brand-name">Афиша</span>
+                    </a>
+                    <p class="footer-desc">Лучшие события города в одном месте.</p>
+                </div>
+
+                <nav class="footer-menu">
+                    <a href="index.html" class="footer-link">Афиша</a>
+                    <a href="about.html" class="footer-link">О проекте</a>
+                </nav>
+
+                <div class="social-links">
+                    <a href="#" class="social-circle">VK</a>
+                    <a href="#" class="social-circle">TG</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom footer-centered">
+                <p>© 2026 Афиша Владикавказа. Учебный проект.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
