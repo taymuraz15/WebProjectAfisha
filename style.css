@@ -1111,3 +1111,22 @@ h4,
 }
 
 
+.empty-box {
+  background-color: #FFFFFF;
+  border: 1px dashed #D1D5DB;
+  border-radius: 20px;
+  padding: 56px 24px;
+  text-align: center;
+}
+
+.empty-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.empty-text {
+  font-size: 15px;
+  color: #6B7280;
+  margin-bottom: 24px;
+}
